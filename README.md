@@ -10,7 +10,7 @@ One adjustment that I struggled with is when the code returned multiple rows of 
 
 This wasn't the best project I could've done, considering that I could've made the scraper more precise.
 
-Project grade: 7/10
+Project grade: 6.5/10
 
 Improvements to make: Try to do it by myself
 
